@@ -122,7 +122,7 @@ export default function Home() {
 
       reader.readAsDataURL(file)
     }
-  }, [model])
+  }, [model, classifyImage])
 
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
     onDrop,
@@ -194,7 +194,7 @@ export default function Home() {
           className="text-center mb-12"
         >
           <h2 className="text-5xl font-extrabold text-gray-900 mb-4">
-            Discover What's in Your Image
+            Discover What&apos;s in Your Image
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Upload an image and let our advanced CNN neural network classify it into one of six natural scene categories
